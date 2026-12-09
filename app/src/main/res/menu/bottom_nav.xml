@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_home" android:icon="@drawable/ic_home" android:title="الرئيسية" />
+    <item android:id="@+id/nav_tx" android:icon="@drawable/ic_list" android:title="المعاملات" />
+    <item android:id="@+id/nav_debts" android:icon="@drawable/ic_people" android:title="الديون" />
+    <item android:id="@+id/nav_reports" android:icon="@drawable/ic_chart" android:title="التقارير" />
+    <item android:id="@+id/nav_more" android:icon="@drawable/ic_menu" android:title="المزيد" />
+</menu>
